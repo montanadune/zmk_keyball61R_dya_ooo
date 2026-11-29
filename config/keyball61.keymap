@@ -115,7 +115,7 @@
         symbol_layer {
             label = "SYM";
             bindings = <
-                          &kp JP_CARET      &kp PG_DN          &kp PG_UP       &trans    &kp JP_BACKQUOTE  &kp INS
+                          &kp JP_CARET      &kp PG_DN          &kp PG_UP       &trans    &kp JP_BACKQUOTE  &bootloader
                           &kp PERCENT       &kp QUESTION       &kp JP_EQUAL    &kp HASH  &kp JP_YEN        &trans
                           &kp JP_PIPE       &kp EXCLAMATION    &kp JP_AT       &kp UP    &kp DOLLAR        &trans
             &kp JP_TILDE  &kp JP_AMPERSAND  &kp JP_UNDERSCORE  &kp RIGHT       &kp DOWN  &kp LEFT          &kp CAPS
