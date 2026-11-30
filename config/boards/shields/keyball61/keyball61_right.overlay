@@ -61,7 +61,7 @@
         direct {
             kscan = <&kscan_direct>;
             row-offset = <2>;
-            col-offset = <6>;
+            col-offset = <0>;
         };
     };
 };
