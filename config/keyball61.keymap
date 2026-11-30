@@ -61,11 +61,11 @@
         default_layer {
             label = "DEFAULT";
             bindings = <
-                &kp JP_LBRACE  &kp LESS_THAN  &kp JP_LPAREN  &kp JP_LBRACKET  &kp SEMI   &kp LC(Z)
-                &kp F          &kp A          &kp R          &kp K            &kp P      &kp JP_HANZEN
-                &kp O          &kp E          &kp H          &kp T            &kp D      &kp BSPC
-                &kp SPACE      &kp U          &kp I          &kp N            &kp S      &kp Y          &kp RIGHT_SHIFT
-                &kp ENTER      &kp SPACE                                                 &none          &kp N9
+                           &kp JP_LBRACE  &kp LESS_THAN  &kp JP_LPAREN  &kp JP_LBRACKET  &kp SEMI   &kp LC(Z)
+                           &kp F          &kp A          &kp R          &kp K            &kp P      &kp JP_HANZEN
+                &kp N0    &kp O          &kp E          &kp H          &kp T            &kp D      &kp BSPC
+                &kp SPACE  &kp U          &kp I          &kp N          &kp S            &kp Y      &kp RIGHT_SHIFT
+                &kp ENTER  &kp SPACE                                                     &none      &kp N9
             >;
         };
 
@@ -73,11 +73,11 @@
         layer_1 {
             label = "LAYER1";
             bindings = <
-                &trans         &trans         &trans         &trans           &trans     &trans
-                &trans         &trans         &trans         &trans           &trans     &trans
-                &trans         &trans         &trans         &trans           &trans     &trans
-                &trans         &trans         &trans         &trans           &trans     &trans         &trans
-                &trans         &trans                                                    &trans         &trans
+                           &trans         &trans         &trans         &trans           &trans     &trans
+                           &trans         &trans         &trans         &trans           &trans     &trans
+                &trans     &trans         &trans         &trans         &trans           &trans     &trans
+                &trans     &trans         &trans         &trans         &trans           &trans     &trans
+                &trans     &trans                                                        &trans     &trans
             >;
         };
 
@@ -85,11 +85,11 @@
         layer_2 {
             label = "LAYER2";
             bindings = <
-                &trans         &trans         &trans         &trans           &trans     &trans
-                &trans         &trans         &trans         &trans           &trans     &trans
-                &trans         &trans         &trans         &trans           &trans     &trans
-                &trans         &trans         &trans         &trans           &trans     &trans         &trans
-                &trans         &trans                                                    &trans         &trans
+                           &trans         &trans         &trans         &trans           &trans     &trans
+                           &trans         &trans         &trans         &trans           &trans     &trans
+                &trans     &trans         &trans         &trans         &trans           &trans     &trans
+                &trans     &trans         &trans         &trans         &trans           &trans     &trans
+                &trans     &trans                                                        &trans     &trans
             >;
         };
 
@@ -97,11 +97,11 @@
         mouse_layer {
             label = "MOUSE";
             bindings = <
-                &bootloader    &trans         &trans         &trans           &trans     &bt BT_CLR_ALL
-                &trans         &trans         &trans         &trans           &trans     &trans
-                &kp PAGE_UP    &trans         &mo SCROLL     &mo SCROLL       &mkp LCLK  &mkp RCLK
-                &mkp LCLK      &kp PAGE_DOWN  &trans         &trans           &trans     &trans         &trans
-                &trans         &trans                                                    &trans         &trans
+                           &bootloader    &trans         &trans         &trans           &trans     &bt BT_CLR_ALL
+                           &trans         &trans         &trans         &trans           &trans     &trans
+                &trans     &kp PAGE_UP    &trans         &mo SCROLL     &mo SCROLL       &mkp LCLK  &mkp RCLK
+                &mkp LCLK  &kp PAGE_DOWN  &trans         &trans         &trans           &trans     &trans
+                &trans     &trans                                                        &trans     &trans
             >;
         };
 
@@ -109,11 +109,11 @@
         scroll_layer {
             label = "SCROLL";
             bindings = <
-                &trans         &trans         &trans         &trans           &trans     &trans
-                &trans         &trans         &trans         &trans           &trans     &trans
-                &trans         &trans         &trans         &trans           &trans     &trans
-                &trans         &trans         &trans         &trans           &trans     &trans         &trans
-                &trans         &trans                                                    &trans         &trans
+                           &trans         &trans         &trans         &trans           &trans     &trans
+                           &trans         &trans         &trans         &trans           &trans     &trans
+                &trans     &trans         &trans         &trans         &trans           &trans     &trans
+                &trans     &trans         &trans         &trans         &trans           &trans     &trans
+                &trans     &trans                                                        &trans     &trans
             >;
         };
 
@@ -121,11 +121,11 @@
         snipe_layer {
             label = "SNIPE";
             bindings = <
-                &trans         &trans         &trans         &trans           &trans     &trans
-                &trans         &trans         &trans         &trans           &trans     &trans
-                &trans         &trans         &trans         &trans           &trans     &trans
-                &trans         &trans         &trans         &trans           &trans     &trans         &trans
-                &trans         &trans                                                    &trans         &trans
+                           &trans         &trans         &trans         &trans           &trans     &trans
+                           &trans         &trans         &trans         &trans           &trans     &trans
+                &trans     &trans         &trans         &trans         &trans           &trans     &trans
+                &trans     &trans         &trans         &trans         &trans           &trans     &trans
+                &trans     &trans                                                        &trans     &trans
             >;
         };
     };
