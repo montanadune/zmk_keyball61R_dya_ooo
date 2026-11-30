@@ -1,7 +1,9 @@
 #define DEFAULT 0
-#define MOUSE 1
-#define SCROLL 2
-#define SNIPE 3
+#define LAYER1  1
+#define LAYER2  2
+#define MOUSE   3
+#define SCROLL  4
+#define SNIPE   5
 
 #include <behaviors/mouse_keys.dtsi>
 #include <behaviors/runtime_macro.dtsi>
@@ -67,7 +69,31 @@
             >;
         };
 
-        /* レイヤー1：オートマウス（ボール操作で自動有効） */
+        /* レイヤー1：追加レイヤー1 */
+        layer_1 {
+            label = "LAYER1";
+            bindings = <
+                &trans         &trans         &trans         &trans           &trans     &trans
+                &trans         &trans         &trans         &trans           &trans     &trans
+                &trans         &trans         &trans         &trans           &trans     &trans
+                &trans         &trans         &trans         &trans           &trans     &trans         &trans
+                &trans         &trans                                                    &trans         &trans
+            >;
+        };
+
+        /* レイヤー2：追加レイヤー2 */
+        layer_2 {
+            label = "LAYER2";
+            bindings = <
+                &trans         &trans         &trans         &trans           &trans     &trans
+                &trans         &trans         &trans         &trans           &trans     &trans
+                &trans         &trans         &trans         &trans           &trans     &trans
+                &trans         &trans         &trans         &trans           &trans     &trans         &trans
+                &trans         &trans                                                    &trans         &trans
+            >;
+        };
+
+        /* レイヤー3：オートマウス（ボール操作で自動有効） */
         mouse_layer {
             label = "MOUSE";
             bindings = <
@@ -79,7 +105,7 @@
             >;
         };
 
-        /* レイヤー2：スクロール（マウスレイヤー中にH位置を長押し） */
+        /* レイヤー4：スクロール（マウスレイヤー中にH位置を長押し） */
         scroll_layer {
             label = "SCROLL";
             bindings = <
@@ -91,7 +117,7 @@
             >;
         };
 
-        /* レイヤー3：スナイプ */
+        /* レイヤー5：スナイプ */
         snipe_layer {
             label = "SNIPE";
             bindings = <
@@ -105,16 +131,16 @@
     };
 };
 
-/* レイヤー番号を 1 (MOUSE) / 2 (SCROLL) に合わせて更新 */
+/* レイヤー番号を 3 (MOUSE) / 4 (SCROLL) に合わせて更新 */
 &mouse_runtime_input_processor {
     temp-layer-enabled;
-    temp-layer = <1>;
+    temp-layer = <3>;
     temp-layer-activation-delay-ms = <200>;
     temp-layer-deactivation-delay-ms = <400>;
 };
 
 &scroll_runtime_input_processor {
-    active-layers = <BIT(2)>;
+    active-layers = <BIT(4)>;
     x-codes = <INPUT_REL_X>;
     y-codes = <INPUT_REL_Y>;
     xy-to-scroll-enabled;
