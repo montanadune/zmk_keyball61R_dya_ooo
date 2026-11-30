@@ -80,7 +80,7 @@
                            &kp F          &kp A          &kp R            &kp K            &kp P         &kp JP_HANZEN
                            &kp O          &kp E          &kp H            &kp T            &kp D         &kp BSPC
             &kp SPACE      &kp U          &kp I          &kp N            &kp S            &kp Y         &kp RIGHT_SHIFT
-            &lt NUM ENTER  &lt OPT SPACE                                                   &kp N8         &kp N8
+            &lt NUM ENTER  &lt OPT SPACE                                                   &kp N8         &kp N9
             >;
         };
 
